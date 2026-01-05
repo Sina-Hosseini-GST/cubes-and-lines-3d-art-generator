@@ -1,4 +1,4 @@
-# Cubes & Lines 3D Art Game
+# Cubes & Lines 3D Art Generator
 
 ![Art Sample](./sample.png)
 
